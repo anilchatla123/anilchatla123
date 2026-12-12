@@ -14,3 +14,27 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# Hi, I'm Anil 👋
+
+### Aspiring Software Developer | Python & Web Development
+
+I'm Anil, passionate about learning new technologies and building useful applications. Currently exploring software development and improving my technical skills.
+
+### 🚀 Skills & Tools
+- **Programming:** Python
+- **Web Development:** HTML, CSS, JavaScript
+- **Tools:** Git, GitHub, VS Code
+- **Interests:** Software Development & Application Development
+
+### 📌 Currently Working On
+- Learning Python and Web Development.
+- Building practical projects.
+- Improving problem-solving skills.
+
+### 🤝 How to Reach Me
+- **LinkedIn:** [https://linkedin.com/in/anil-chatla]
+
+
+### 💡 Motto
+"Keep Learning, Keep Building, Keep Growing!"
